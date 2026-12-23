@@ -28,3 +28,7 @@ A Flutter Android app for **Mobile Application Development Lab (CS-314)** at UET
 | **Nadia Shahzad** | 24pwbcs1196 | Frontend & UI/UX | App theme (`app_theme.dart`), reusable widgets, screens (recipe list, detail, add/edit, favorites, shopping list, settings), navigation & layout |
 | **Urooj Fatima** | 24pwbcs1219 | Backend & Database | SQLite setup (`sqflite`, `recipe_book_v2.db`), `DbHelper` (`database/db_helper.dart`), CRUD operations (`recipes`, `shopping_items`, `user_prefs`), reactive state (`ValueNotifier`) |
 | **Muhammad Haris Khan** | 24pwbcs1200 | AI & Smart Scanning | On-device Google ML Kit text recognition (Latin script), `RecipeTextParser`, `RecipeCleaner` (Smart Clean-up), offline recipe extraction |
+## Demo Videos
+
+- **Demo Video 1 (App Walkthrough & AI Scan):** [Watch on Google Drive](https://drive.google.com/file/d/1YjCLyMP5ffIfEN0oB3k2W1FUbYwhuAIc/view?usp=sharing)
+- **Demo Video 2:** [Watch on Google Drive](https://drive.google.com/file/d/1RQqfikZh-u2TKlvVmB4HD6q5sei8pgWp/view?usp=sharing)
